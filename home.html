@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIFELINK - Connecting Hearts, Saving Lives</title>
+    <meta name="description" content="LIFELINK connects organ donors with recipients, creating hope and saving lives through the power of human connection.">
+    <link rel="stylesheet" href="home/home.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-heart heart-icon"></i>
+                <span class="brand-text">LIFELINK</span>
+            </div>
+            
+            <nav class="nav-desktop">
+                <a href="#home">Home</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#stories">Stories</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobile-menu">
+            <nav class="mobile-nav">
+                <a href="#home">Home</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#stories">Stories</a>
+                <a href="#about">About</a>
+                <div class="mobile-buttons">
+                    <button class="btn btn-outline">Sign In</button>
+                    <button class="btn btn-primary">Get Started</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Connecting <span class="text-red">Hearts</span>,<br>
+                    Saving <span class="text-blue">Lives</span>
+                </h1>
+                <p class="hero-description">
+                    Every 10 minutes, someone is added to the organ transplant waiting list. 
+                    Your decision to donate can transform tragedy into hope, 
+                    and give the gift of life to those who need it most.
+                </p>
+                <div class="hero-buttons">
+                    <a href="donation-form.html" class="btn btn-primary btn-large">
+                        <i class="fas fa-heart"></i>
+                        I Want to Donate
+                    </a>
+                    <a href="request-form.html" class="btn btn-outline btn-large">
+                        <i class="fas fa-hands-helping"></i>
+                        I Need an Organ
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">100,000+</span>
+                        <span class="stat-label">Lives Saved</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">8</span>
+                        <span class="stat-label">Lives per Donor</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">17</span>
+                        <span class="stat-label">People Die Daily</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="statistics">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Making a <span class="text-blue">Real Impact</span>
+                </h2>
+                <p class="section-description">
+                    Every number represents a life changed, a family reunited, a future restored.
+                </p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-heart text-red"></i>
+                    </div>
+                    <div class="stat-number">25,000+</div>
+                    <div class="stat-label">Lives Saved</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users text-blue"></i>
+                    </div>
+                    <div class="stat-number">50,000+</div>
+                    <div class="stat-label">Registered Donors</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock text-green"></i>
+                    </div>
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Emergency Response</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-check-circle text-purple"></i>
+                    </div>
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    How <span class="text-green">LIFELINK</span> Works
+                </h2>
+                <p class="section-description">
+                    Our streamlined process makes organ donation safe, efficient, and compassionate.
+                </p>
+            </div>
+            
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-icon bg-blue">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <h3 class="step-title">Register</h3>
+                    <p class="step-description">Create your profile and specify your needs or donation preferences</p>
+                    <div class="step-arrow">
+                        <div class="arrow-line"></div>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon bg-green">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="step-title">Match</h3>
+                    <p class="step-description">Our AI-powered system finds compatible matches based on medical criteria</p>
+                    <div class="step-arrow">
+                        <div class="arrow-line"></div>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon bg-purple">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="step-title">Connect</h3>
+                    <p class="step-description">Get connected with medical professionals and coordinate the process</p>
+                    <div class="step-arrow">
+                        <div class="arrow-line"></div>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon bg-red">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="step-title">Save Lives</h3>
+                    <p class="step-description">Complete the donation process and transform lives forever</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="stories" class="stories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Stories of <span class="text-red">Hope</span>
+                </h2>
+                <p class="section-description">
+                    Real people, real stories, real impact. See how LIFELINK is changing lives every day.
+                </p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "LIFELINK gave me a second chance at life. The process was seamless, and the support team was incredible throughout my journey."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-name">Sarah Johnson</div>
+                        <div class="author-role">Kidney Recipient</div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "Being able to help others through our loss brought us comfort. LIFELINK handled everything with such care and respect."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-name">Michael Chen</div>
+                        <div class="author-role">Donor Family</div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">
+                        "As a medical professional, I appreciate LIFELINK's commitment to safety and efficiency. It's revolutionizing organ donation."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-name">Dr. Emily Rodriguez</div>
+                        <div class="author-role">Transplant Surgeon</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <i class="fas fa-heart cta-heart"></i>
+                
+                <h2 class="cta-title">Ready to Save a Life?</h2>
+                
+                <p class="cta-description">
+                    Join thousands of heroes who have already made the decision to give the gift of life. 
+                    Every registration matters. Every donation counts.
+                </p>
+                
+                <div class="cta-buttons">
+                    <a href="donation-form.html" class="btn btn-white btn-large">
+                        Register as Donor
+                        <i class="fas fa-heart"></i>
+                    </a>
+                </div>
+                
+                <div class="cta-info">
+                    Available 24/7 • Completely Free
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-heart heart-icon"></i>
+                        <span class="brand-text">LIFELINK</span>
+                    </div>
+                    <p class="footer-description">
+                        Connecting hearts, saving lives, creating hope. Together, we make miracles possible.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link facebook">f</a>
+                        <a href="#" class="social-link linkedin">in</a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                        <li><a href="#">Medical Partners</a></li>
+                        <li><a href="#">Support Center</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Medical Ethics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>8798456213</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>lifelink@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Available Nationwide</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 LIFELINK. All rights reserved. Saving lives, one connection at a time.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="home/home.js"></script>
+</body>
+</html>

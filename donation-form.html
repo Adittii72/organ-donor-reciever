@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become a LifeSaver - LIFELINK Organ Donation</title>
+    <meta name="description" content="Register as an organ donor and save lives through LIFELINK">
+    <link rel="stylesheet" href="home/home.css">
+    <link rel="stylesheet" href="donation-form/donation-form.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-heart heart-icon"></i>
+                <span class="brand-text">LIFELINK</span>
+            </div>
+            
+            <nav class="nav-desktop">
+                <a href="home.html">Home</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#stories">Stories</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobile-menu">
+            <nav class="mobile-nav">
+                <a href="home.html">Home</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#stories">Stories</a>
+                <a href="#about">About</a>
+                <div class="mobile-buttons">
+                    <button class="btn btn-outline">Sign In</button>
+                    <button class="btn btn-primary">Get Started</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="donate-main">
+        <div class="container">
+            <div class="donate-hero">
+                <div class="hero-icon">
+                    <i class="fas fa-heart donate-heart"></i>
+                    <div class="heart-pulse-bg"></div>
+                </div>
+                <h1 class="donate-title">
+                    Become a <span class="text-blue">Life</span><span class="text-green">Saver</span>
+                </h1>
+                <p class="donate-description">
+                    Your decision to donate can save up to 8 lives and heal countless others. 
+                    Fill out the form below to register as an organ donor.
+                </p>
+            </div>
+
+            <div class="form-container">
+                <div class="form-card">
+                    <div class="form-header">
+                        <h2 class="form-title">
+                            <i class="fas fa-shield-alt form-icon"></i>
+                            Donor Registration Form
+                        </h2>
+                        <p class="form-subtitle">All information is kept confidential and secure</p>
+                    </div>
+                    
+                    <form id="donorForm" class="donor-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="fullName" class="form-label">
+                                    <i class="fas fa-user"></i>
+                                    Full Name
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="fullName" 
+                                    name="fullName" 
+                                    class="form-input" 
+                                    placeholder="Enter your full name"
+                                    required
+                                >
+                                <div class="error-message" id="fullNameError"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="age" class="form-label">
+                                    <i class="fas fa-calendar"></i>
+                                    Age
+                                </label>
+                                <input 
+                                    type="number" 
+                                    id="age" 
+                                    name="age" 
+                                    class="form-input" 
+                                    placeholder="Enter your age"
+                                    min="18" 
+                                    max="80"
+                                    required
+                                >
+                                <div class="error-message" id="ageError"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="gender" class="form-label">Gender</label>
+                                <select id="gender" name="gender" class="form-select" required>
+                                    <option value="">Select your gender</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <div class="error-message" id="genderError"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactNumber" class="form-label">
+                                    <i class="fas fa-phone"></i>
+                                    Contact Number
+                                </label>
+                                <input 
+                                    type="tel" 
+                                    id="contactNumber" 
+                                    name="contactNumber" 
+                                    class="form-input" 
+                                    placeholder="Enter your phone number"
+                                    required
+                                >
+                                <div class="error-message" id="contactNumberError"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bloodGroup" class="form-label">
+                                    <i class="fas fa-tint"></i>
+                                    Blood Group
+                                </label>
+                                <select id="bloodGroup" name="bloodGroup" class="form-select" required>
+                                    <option value="">Select your blood group</option>
+                                    <option value="A+">A+</option>
+                                    <option value="A-">A-</option>
+                                    <option value="B+">B+</option>
+                                    <option value="B-">B-</option>
+                                    <option value="O+">O+</option>
+                                    <option value="O-">O-</option>
+                                    <option value="AB+">AB+</option>
+                                    <option value="AB-">AB-</option>
+                                </select>
+                                <div class="error-message" id="bloodGroupError"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-group organs-section">
+                            <label class="form-label organs-label">Organs/Tissues to Donate</label>
+                            <div class="organs-grid">
+                                <div class="organ-option">
+                                    <input type="checkbox" id="kidney" name="organs" value="kidney">
+                                    <label for="kidney">Kidney</label>
+                                </div>
+                                <div class="organ-option">
+                                    <input type="checkbox" id="liver" name="organs" value="liver">
+                                    <label for="liver">Liver</label>
+                                </div>
+                                <div class="organ-option">
+                                    <input type="checkbox" id="heart" name="organs" value="heart">
+                                    <label for="heart">Heart</label>
+                                </div>
+                                <div class="organ-option">
+                                    <input type="checkbox" id="lungs" name="organs" value="lungs">
+                                    <label for="lungs">Lungs</label>
+                                </div>
+                                <div class="organ-option">
+                                    <input type="checkbox" id="cornea" name="organs" value="cornea">
+                                    <label for="cornea">Cornea/Eyes</label>
+                                </div>
+                                <div class="organ-option">
+                                    <input type="checkbox" id="pancreas" name="organs" value="pancreas">
+                                    <label for="pancreas">Pancreas</label>
+                                </div>
+                                <div class="organ-option">
+                                    <input type="checkbox" id="skin" name="organs" value="skin">
+                                    <label for="skin">Skin</label>
+                                </div>
+                                <div class="organ-option">
+                                    <input type="checkbox" id="bone" name="organs" value="bone">
+                                    <label for="bone">Bone</label>
+                                </div>
+                            </div>
+                            <div class="error-message" id="organsError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="healthConditions" class="form-label">
+                                Health Conditions (Optional)
+                            </label>
+                            <textarea 
+                                id="healthConditions" 
+                                name="healthConditions" 
+                                class="form-textarea" 
+                                placeholder="Please mention any health conditions, allergies, or medical history that might be relevant..."
+                                rows="4"
+                            ></textarea>
+                        </div>
+
+                        <div class="form-group consent-section">
+                            <div class="consent-box">
+                                <input type="checkbox" id="consent" name="consent" required>
+                                <label for="consent" class="consent-label">
+                                    <span class="consent-title">I hereby give my consent to donate my organs/tissues after my death</span>
+                                    <span class="consent-subtitle">I understand that this decision can be revoked at any time, and my family will be informed of this decision.</span>
+                                </label>
+                            </div>
+                            <div class="error-message" id="consentError"></div>
+                        </div>
+
+                        <div class="form-buttons">
+                            <button type="submit" class="btn btn-primary btn-large btn-gradient">
+                                <i class="fas fa-heart"></i>
+                                Register as Donor
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="trust-indicators">
+                <div class="trust-item">
+                    <i class="fas fa-heart text-red"></i>
+                    <span>Trusted by 25,000+ Donors</span>
+                </div>
+                <div class="trust-item">
+                    <i class="fas fa-phone text-blue"></i>
+                    <span>24/7 Support Available</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-heart heart-icon"></i>
+                        <span class="brand-text">LIFELINK</span>
+                    </div>
+                    <p class="footer-description">
+                        Connecting hearts, saving lives, creating hope. Together, we make miracles possible.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link facebook">f</a>
+                        <a href="#" class="social-link linkedin">in</a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                        <li><a href="#">Medical Partners</a></li>
+                        <li><a href="#">Support Center</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Medical Ethics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>8798456213</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>lifelink@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Available Nationwide</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 LIFELINK. All rights reserved. Saving lives, one connection at a time.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="home/home.js"></script>
+    <script src="donation-form/donation-form.js"></script>
+</body>
+</html>
